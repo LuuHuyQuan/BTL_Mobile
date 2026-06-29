@@ -1,0 +1,119 @@
+<resources>
+    <string name="app_name">Project_SpaLab</string>
+    <string name="logo_desc">Logo</string>
+    <string name="app_title">SpaLab</string>
+    <string name="nav_shop">Shop</string>
+    <string name="nav_service">Service</string>
+    <string name="nav_category">Category</string>
+    <string name="nav_cart">Cart</string>
+    <string name="nav_account">Account</string>
+    <string name="search_hint">Tìm kiếm dịch vụ...</string>
+    <string name="search">Search</string>
+    <string name="banner_image_desc">Banner image</string>
+    <string name="banner_btn">Shop Now</string>
+
+    <!-- Service Categories -->
+    <string name="service_categories_title">Whole Spectrum Of Aesthetic Services</string>
+    <string name="service_categories_subtitle">Whole Spectrum Of Aesthetic Services</string>
+    <string name="category_image_desc">Category image</string>
+
+    <!-- Products -->
+    <string name="all_beauty_essentials">All Beauty Essentials</string>
+    <string name="beauty_wellness">Beauty &amp; Wellness</string>
+    <string name="product_image_desc">Product image</string>
+    <string name="add_to_cart">Add To Cart</string>
+
+    <!-- Service List -->
+    <string name="latest_beauty_blog">Latest Beauty Blog</string>
+    <string name="get_instant_beauty_news">Get Instant Beauty News</string>
+    <string name="service_image_desc">Service image</string>
+    <string name="calendar_desc">Calendar</string>
+    <string name="comment_desc">Comments</string>
+    <string name="author_desc">Author</string>
+    <string name="category_desc">Category</string>
+    <string name="read_more">Read More</string>
+    <string name="view_all">View All</string>
+    <string name="view_all_products">Xem tất cả sản phẩm</string>
+    <string name="product_detail_title">Chi tiết sản phẩm</string>
+    <string name="back_desc">Quay lại</string>
+    <string name="hot_desc">Hot</string>
+    <string name="flavour_label">Flavour:</string>
+    <string name="flavour_1">Chocolate</string>
+    <string name="flavour_2">Rose</string>
+    <string name="weight_label">Weight:</string>
+    <string name="weight_1">10g</string>
+    <string name="weight_2">5g</string>
+    <string name="add_to_wishlist">Add to wishlist</string>
+    <string name="add_to_compare">Add to compare</string>
+    <string name="share">Share</string>
+    <string name="wishlist_desc">Wishlist</string>
+    <string name="compare_desc">Compare</string>
+    <string name="share_desc">Share</string>
+
+    <!-- Cart -->
+    <string name="cart_title">Giỏ hàng</string>
+    <string name="empty_cart_desc">Giỏ hàng trống</string>
+    <string name="empty_cart_message">Giỏ hàng trống!</string>
+    <string name="empty_cart_sub">Hãy thêm sản phẩm yêu thích vào giỏ hàng</string>
+    <string name="continue_shopping">Tiếp tục mua sắm</string>
+    <string name="remove_desc">Xóa</string>
+    <string name="promo_hint">Nhập mã giảm giá...</string>
+    <string name="apply">Áp dụng</string>
+    <string name="order_summary">Tổng đơn hàng</string>
+    <string name="subtotal">Tạm tính</string>
+    <string name="shipping">Phí vận chuyển</string>
+    <string name="total">Tổng cộng</string>
+    <string name="proceed_checkout">Tiến hành thanh toán</string>
+
+    <!-- Checkout -->
+    <string name="checkout_title">Thanh toán</string>
+    <string name="step_info">Thông tin</string>
+    <string name="step_payment">Thanh toán</string>
+    <string name="step_confirm">Xác nhận</string>
+    <string name="customer_info">Thông tin khách hàng</string>
+    <string name="hint_name">Họ và tên *</string>
+    <string name="hint_phone">Số điện thoại *</string>
+    <string name="hint_email">Email</string>
+    <string name="hint_address">Địa chỉ giao hàng *</string>
+    <string name="hint_note">Ghi chú đơn hàng</string>
+    <string name="payment_method">Phương thức thanh toán</string>
+    <string name="payment_cod">Thanh toán khi nhận hàng</string>
+    <string name="payment_cod_desc">Thanh toán bằng tiền mặt khi nhận hàng</string>
+    <string name="payment_bank">Chuyển khoản ngân hàng</string>
+    <string name="payment_bank_desc">Chuyển khoản qua tài khoản ngân hàng</string>
+    <string name="payment_momo">Ví MoMo</string>
+    <string name="payment_momo_desc">Thanh toán qua ví điện tử MoMo</string>
+    <string name="place_order">Đặt hàng</string>
+
+    <!-- Order Success -->
+    <string name="order_complete">Hoàn tất</string>
+    <string name="order_success_title">Đặt hàng thành công!</string>
+    <string name="order_details">Chi tiết đơn hàng</string>
+    <string name="order_id_label">Mã đơn hàng</string>
+    <string name="order_date_label">Ngày đặt</string>
+    <string name="payment_label">Thanh toán</string>
+    <string name="back_to_shop">Quay lại cửa hàng</string>
+    <string name="view_orders">Xem đơn hàng của tôi</string>
+
+    <!-- Quantity selector -->
+    <string name="qty_minus">−</string>
+    <string name="qty_default">1</string>
+    <string name="qty_plus">+</string>
+
+    <!-- Auth -->
+    <string name="auth_welcome_back">Chào mừng bạn trở lại</string>
+    <string name="auth_login">Đăng nhập</string>
+    <string name="auth_register">Đăng ký</string>
+    <string name="auth_create_account">Tạo tài khoản mới</string>
+    <string name="auth_email_hint">Nhập email của bạn</string>
+    <string name="auth_password_hint">Nhập mật khẩu</string>
+    <string name="auth_name_hint">Nhập họ và tên</string>
+    <string name="auth_phone_hint">Nhập số điện thoại</string>
+    <string name="auth_confirm_password_hint">Nhập lại mật khẩu</string>
+    <string name="auth_forgot_password">Quên mật khẩu?</string>
+    <string name="auth_or">hoặc</string>
+    <string name="auth_has_account">Đã có tài khoản?</string>
+    <string name="auth_login_subtitle">Đăng nhập để tiếp tục mua sắm</string>
+    <string name="auth_register_subtitle">Điền thông tin để tạo tài khoản</string>
+    <string name="auth_logout">Đăng xuất</string>
+</resources>

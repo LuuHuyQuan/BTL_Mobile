@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="purple_primary">#6F4289</color>
+    <color name="purple_dark">#5B3671</color>
+    <color name="purple_light">#8B6AA0</color>
+    <color name="purple_soft">#F3EDF7</color>
+    <color name="purple_badge">#CC6F4289</color>
+    <color name="star_yellow">#FFC107</color>
+    <color name="bg_light">#F8F6FA</color>
+    <color name="bg_card">#FFFFFF</color>
+    <color name="text_primary">#2D2438</color>
+    <color name="text_secondary">#6B5E7B</color>
+    <color name="text_hint">#9E93A8</color>
+    <color name="divider">#E8E0EE</color>
+    <color name="price_red">#D32F2F</color>
+    <color name="discount_bg">#2D2438</color>
+</resources>

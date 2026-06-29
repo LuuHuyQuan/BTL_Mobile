@@ -1,0 +1,9 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.Project_SpaLab" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/purple_primary</item>
+        <item name="colorPrimaryDark">@color/purple_dark</item>
+        <item name="colorAccent">@color/purple_light</item>
+        <item name="android:statusBarColor">@color/purple_dark</item>
+    </style>
+    <style name="Theme.Project_SpaLab" parent="Base.Theme.Project_SpaLab" />
+</resources>
